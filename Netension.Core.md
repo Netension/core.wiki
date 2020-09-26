@@ -32,13 +32,3 @@ public void Method()
     Console.WriteLine($"Name: {ExampleEnumeration.Example2.Name}, Value: {ExampleEnumeration.Example2.Value}");
 }
 ```
-
-> [String interpolation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/tokens/interpolated) makes possible to use variables inside a [string](https://docs.microsoft.com/en-us/dotnet/api/system.string?view=netcore-3.1). 
-> For example:
-> ```csharp
-> Console.WriteLine($"Name {object.Name}");
-> ```
-> This equals with the following statement:
-> ```csharp
-> Console.WriteLine(string.Format("Name {0}", object.Name));
-> ```
