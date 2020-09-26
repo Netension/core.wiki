@@ -1,2 +1,0 @@
-
-Netension.Core
