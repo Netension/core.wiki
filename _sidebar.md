@@ -1,2 +1,2 @@
 [Home](Home)
-[Netension.Core](Netension.Core package)
+[Netension.Core](Netension.Core)
